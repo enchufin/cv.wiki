@@ -1,6 +1,7 @@
 # Eduardo Butragueño Romón
 ## <span style="color:grey"> Multimedia Designer & Frontend Developer </span>
-![foto](http://lincografic.com/cv/images/EduardoButraguenoRomon.webp)
+![image](https://github.com/enchufin/cv/assets/6702744/62b01261-b247-47b5-8035-ebbaba9e2491)
+
 ### Contact Information
 
 
