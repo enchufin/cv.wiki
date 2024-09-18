@@ -9,52 +9,54 @@
 `linkedin:`[eduardo-butragueno](https://www.linkedin.com/in/eduardo-butragueno/) |
 `github:`[enchufin](https://github.com/enchufin)
 
-## Summary
+## Professional Summary
 
-Multimedia designer and web developer with 13 years of experience combining creativity and technical skills. Specialized in graphic design, digital marketing, and front-end development, with a recent focus on technologies such as React and Next.js. Skilled at managing multimedia projects from conceptualization to execution using agile methodologies and teamwork.
+Multimedia designer and web developer with 13 years of experience combining creativity and technical expertise. Specialized in graphic design, digital marketing, and front-end development, with a recent focus on technologies such as React and Next.js. Proven ability to manage multimedia projects from concept to completion, using agile methodologies and a collaborative approach.
 
 ## Skills
 
-***Design***: Adobe Creative Suite (Photoshop, Illustrator, InDesign), graphic design, multimedia production, photography, video editing and retouching
+***Design***: Adobe Creative Suite (Photoshop, Illustrator, InDesign), graphic design, multimedia production, photography, video editing, and retouching.
 
-***Development***: HTML, CSS, JavaScript, PHP, Java, C#, SQL
+***Development***: HTML, CSS, JavaScript, PHP, Java, C#, SQL.
 
-***Frameworks***: WordPress, React, Next.js, Spring Boot, Tailwind, Symfony
+***Frameworks***: WordPress, React, Next.js, Spring Boot, Tailwind, Symfony.
 
-***Templates***: Vuexy, Enfold, Elementor
+***Templates***: Vuexy, Enfold, Elementor.
 
-***Version Control***: Git, GitHub
+***Version Control***: Git, GitHub.
 
-***Marketing***: Campaign design, email marketing, social media content creation
+***Marketing***: Campaign design, email marketing, social media content creation.
 
 ## Education
 
-*Jun 2024*, Professional Certificate in Application Development with Web Technologies - CIFO La Violeta
+*Jul 2024*, Professional Certificate in Application Development with Web Technologies - CIFO La Violeta
 
 *Jun 2017*, Degree in Multimedia - Open University of Catalonia (UOC)
 
+*Jun 2014*, Professional Certificate in Object-Oriented Programming and Relational Database Systems - Proyecto Universidad Empresa (PUE)
+
 *Jun 2003*, Higher Education in Plastic Arts and Design in Illustration - EASD Serra i Abella
 
-## Experience
+## Professional Experience
 
 ### Web Application Developer Intern, ESONDE, Barcelona
 
 *2024*
 
-- Actively contributed to the development and implementation of the crypto trading app Piranha using Vuexy, focusing on interface design and functionality.
-- Designed the app’s logo and style guide, ensuring a cohesive visual identity.
-- Customized the Vuexy template for both the landing page and dashboard, improving user experience.
-- Implemented multilingual dictionary management, making the app accessible in three languages.
-- Collaborated on implementing permissions using NextAuth, ensuring secure authentication and authorization.
+- Contributed to the development and implementation of the crypto trading app **Piranha** using Vuexy, with a focus on interface design and functionality.
+- Designed the logo and created the style guide, ensuring a consistent visual identity.
+- Customized the Vuexy template for the landing page and dashboard, enhancing the user experience.
+- Implemented multilingual dictionary management, making the app available in three languages.
+- Assisted in implementing permissions with NextAuth, securing authentication and authorization processes.
 
 ### Senior Multimedia Designer, DigitalBox, Barcelona
 
 *2018 - 2022*
 
-- Led the development of digital marketing campaigns, including banner design, email marketing, and social media content.
+- Led digital marketing campaigns, including banner design, email marketing, and social media content creation.
 - Designed and maintained corporate websites and client projects using WordPress and front-end technologies.
-- Managed branding projects, creating logos and corporate material for partners and certifications.
-- Produced corporate photography and video editing for events and product launches.
+- Managed branding projects, creating logos and corporate materials for partners and certifications.
+- Produced corporate photography and edited videos for events and product launches.
 
 ### Freelance Designer, Lincografic, Barcelona
 
@@ -62,14 +64,14 @@ Multimedia designer and web developer with 13 years of experience combining crea
 
 - Developed graphic design and illustration projects for various clients.
 - Designed and managed websites using WordPress and responsive design techniques.
-- Created promotional and advertising material for events and marketing campaigns.
+- Created promotional materials for events and marketing campaigns.
 
 ### Multimedia Design Intern, Incubio - Sharing Academy, Barcelona
 
 *2017*
 
-- Collaborated in the UI/UX design for an educational platform.
-- Created graphic material for marketing campaigns and social media.
+- Contributed to UI/UX design for an educational platform.
+- Created visual assets for marketing campaigns and social media promotion.
 
 ## Languages
 
@@ -83,17 +85,17 @@ Multimedia designer and web developer with 13 years of experience combining crea
 
 *2023*, SEO and Digital Marketing - CIFO La Violeta, Barcelona
 
-*2023*, Community Management, Tools, Analytics, and Reports - CIFO La Violeta, Barcelona
+*2023*, Community Management, Tools, Analytics, and Reporting - CIFO La Violeta, Barcelona
 
 *2022*, Symfony Framework for PHP - CIFO La Violeta, Barcelona
 
-*2021*, Fundamentals of Programming in Python - Python Institute, PUE Barcelona
+*2021*, Fundamentals of Programming in Python - Python Institute, PUE Online
 
-*2021*, Web Development for E-commerce - P&S Global Miranda SL, Barcelona
+*2021*, Web Development for E-commerce - P&S Global Miranda SL, Online
 
 ## Notable Projects
 
 - Collaboration with the NGO [Kasamu Aku](https://www.kasamuaku.org/)
-- Website design and development for DigitalBox
-- Creation of an integral branding campaign for LeadEasily
+- Website design and development for **DigitalBox**
+- Integral branding campaign for **LeadEasily**
 - Design of materials for international technology fairs and congresses
