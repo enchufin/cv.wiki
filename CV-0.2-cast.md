@@ -87,10 +87,9 @@ Diseñador multimedia y desarrollador web con 13 años de experiencia combinando
 
 *2022*, Symfony (Framework para PHP) - CIFO La Violeta, Barcelona
 
-*2021*, Fundamentos de Programación en Python - Python Institute, PUE Barcelona
+*2021*, Fundamentos de Programación en Python - Python Institute, PUE online
 
-*2021*, Desarrollo Web para Comercio Electrónico - P&S Global Miranda SL, Barcelona
-
+*2021*, Desarrollo Web para Comercio Electrónico - P&S Global Miranda SL, online
 ## Proyectos Destacados
 
 - Colaboración con la ONG [Kasamu Aku](https://www.kasamuaku.org/)
