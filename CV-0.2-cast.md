@@ -1,12 +1,15 @@
 
 # Eduardo Butragueño
-Barcelona, España • 629.151.915 • lincografic@gmail.com • www.lincografic.com
-GitHub: github.com/enchufin • LinkedIn: linkedin.com/in/eduardo-butragueno
+Barcelona, España
+ 
+`email:`[lincografic@gmail.com](mailto:lincografic@gmail.com) |
+`webpage:`[lincografic.com](http://lincografic.com) |
+`linkedin:`[eduardo-butragueno](https://www.linkedin.com/in/eduardo-butragueno/) |
+`github:`[enchufin](https://github.com/enchufin)
 
 #### PERFIL PROFESIONAL
-Diseñador multimedia y desarrollador web con 13 años de experiencia, especializado en diseño gráfico, marketing digital y desarrollo front-end. Habilidades destacadas en ilustración, fotografía y gestión de proyectos multimedia. Profesional creativo con sólidas competencias en comunicación y trabajo en equipo mediante metodologías ágiles con un enfoque creciente en tecnologías de desarrollo web modernas.
 
-Diseñador multimedia y desarrollador web con 13 años de experiencia combinando creatividad y habilidades técnicas. Especializado en diseño gráfico, marketing digital y desarrollo front-end con un enfoque creciente en tecnologías modernas como React y Next.js. Destaco por mi habilidad para gestionar proyectos multimedia desde la conceptualización hasta la ejecución, utilizando metodologías ágiles y trabajo en equipo.
+Diseñador multimedia y desarrollador web con 13 años de experiencia combinando creatividad y habilidades técnicas. Especializado en diseño gráfico, marketing digital y desarrollo front-end enfocandome últimamente en tecnologías como React y Next.js. Destaco por mi habilidad para gestionar proyectos multimedia desde la conceptualización hasta la ejecución, utilizando metodologías ágiles y trabajo en equipo.
 
 #### EDUCACIÓN
 C.P. Desarrollo de aplicaciones con tecnología Web 
