@@ -29,11 +29,13 @@ Diseñador multimedia y desarrollador web con 13 años de experiencia combinando
 
 ## Educación
 
-*Jun 2024*, Certificado Profesional en Desarrollo de Aplicaciones con Tecnologías Web - CIFO La Violeta
+*julio 2024*, Certificado Profesional en Desarrollo de Aplicaciones con Tecnologías Web - CIFO La Violeta
 
-*Jun 2017*, Grado en Multimedia - Universitat Oberta de Catalunya (UOC)
+*junio 2017*, Grado en Multimedia - Universitat Oberta de Catalunya (UOC)
 
-*Jun 2003*, CFGS en Artes Plásticas y Diseño en Ilustración - EASD Serra i Abella
+*junio 2014*, Certificado Profesional en Programación con lenguajes orientados a objetos y base de datos relacionales - Proyecto Universidad Empresa (PUE)
+
+*junio 2003*, CFGS en Artes Plásticas y Diseño en Ilustración - EASD Serra i Abella
 
 ## Experiencia Profesional
 
