@@ -3,7 +3,7 @@
 ![image](https://github.com/enchufin/cv/assets/6702744/62b01261-b247-47b5-8035-ebbaba9e2491)
 
 ### Informació de Contacte
-`tel:`[+34 629 151 915](tel:+34629151915) |
+`tel:`[+34 629151915](tel:+34629151915) |
 `email:`[lincografic@gmail.com](mailto:lincografic@gmail.com) |
 `web:`[lincografic.com](http://lincografic.com) |
 `linkedin:`[eduardo-butragueno](https://www.linkedin.com/in/eduardo-butragueno/) |
