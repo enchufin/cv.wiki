@@ -1,5 +1,5 @@
 # Eduardo Butragueño Romón
-## <span style="color:grey">Dissenyador Multimèdia & Programador Frontend</span>
+## <span style="color:grey">Dissenyador Multimèdia & Desenvolupador Frontend</span>
 ![image](https://github.com/enchufin/cv/assets/6702744/62b01261-b247-47b5-8035-ebbaba9e2491)
 
 ### Informació de Contacte
