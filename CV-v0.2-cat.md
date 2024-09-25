@@ -47,7 +47,7 @@ Dissenyador multimèdia i desenvolupador web amb 13 anys d'experiència combinan
 - Vaig dissenyar el logotip i crear la guia d'estil, assegurant una identitat visual coherent.
 - Vaig personalitzar la plantilla Vuexy per a la Landing Page i el Dashboard, millorant l'experiència d'usuari.
 - Vaig implementar la gestió multilingüe del diccionari, aconseguint una aplicació accessible en tres idiomes.
-- Vaig col·laborar en la implementació de permisos amb NextAuth, assegurant l'autenticació i autorització segures.
+- Vaig col·laborar en la implementació de permisos amb NextAuth, assegurant l'autenticació i autorització.
 
 ### Dissenyador Multimèdia Senior, DigitalBox, Barcelona
 
