@@ -31,11 +31,11 @@ Dissenyador multimèdia i desenvolupador web amb 13 anys d'experiència combinan
 
 *juliol 2024*, Certificat Professional en Desenvolupament d'Aplicacions amb Tecnologies Web - CIFO La Violeta
 
-*junio 2017*, Grau en Multimèdia - Universitat Oberta de Catalunya (UOC)
+*juny 2017*, Grau en Multimèdia - Universitat Oberta de Catalunya (UOC)
 
-*junio 2014*, Certificat Professional en Programació amb llenguatges orientats a objectes i base de dades relacionals - Projecte Universitat Empresa (PUE)
+*juny 2014*, Certificat Professional en Programació amb llenguatges orientats a objectes i base de dades relacionals - Projecte Universitat Empresa (PUE)
 
-*junio 2003*, CFGS en Arts Plàstiques i Disseny en Il·lustració - EASD Serra i Abella
+*juny 2003*, CFGS en Arts Plàstiques i Disseny en Il·lustració - EASD Serra i Abella
 
 ## Experiència Professional
 
