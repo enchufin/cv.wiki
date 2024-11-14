@@ -92,12 +92,8 @@ Diseñador multimedia y desarrollador web con 13 años de experiencia combinando
 *2021*, Fundamentos de Programación en Python - Python Institute, PUE online
 
 *2021*, Desarrollo Web para Comercio Electrónico - P&S Global Miranda SL, online
-## Proyectos Destacados
 
-- Colaboración pro-bono en mantenimiento web para la ONG [Kasamu Aku](https://www.kasamuaku.org/)
-- Diseño y dirección del desarrollo de material multimedia interactivo para Controlsa (DVD + CD), cumpliendo plazos críticos para su presentación en la exposición internacional de Ginebra
-- Diseño y desarrollo de sitio web corporativo para DigitalBox, incluyendo implementación completa de estrategia digital en Wordpress
-- Creación y gestión de campaña de branding integral para LeadEasily
+## Proyectos Destacados
 
 - Colaboración pro-bono con la ONG [Kasamu Aku](https://www.kasamuaku.org/) en desarrollo y mantenimiento web
 - Diseño y desarrollo de material multimedia interactivo para Controlsa (DVD + CD), cumpliendo el plazo para la presentación del prototipo en la exposición internacional de Ginebra
