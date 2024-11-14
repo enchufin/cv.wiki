@@ -9,19 +9,21 @@
 `linkedin:`[eduardo-butragueno](https://www.linkedin.com/in/eduardo-butragueno/) |
 `github:`[enchufin](https://github.com/enchufin)
 
-## Perfil Profesional
-Diseñador multimedia y desarrollador web con 13 años de experiencia combinando creatividad, gestión de proyectos y habilidades técnicas. Especializado en diseño gráfico, marketing digital y desarrollo front-end, con un enfoque reciente en tecnologías como React y Next.js. Destaco por mi capacidad para gestionar proyectos multimedia desde la conceptualización hasta la ejecución, utilizando metodologías ágiles y trabajo en equipo.
+## Perfil Profesional 
+
+Diseñador multimedia y desarrollador web con 13 años de experiencia combinando creatividad y habilidades técnicas. Especializado en diseño gráfico, marketing digital y desarrollo front-end, con experiencia reciente en React y Next.js. Con enfoque en la gestión de proyectos multimedia desde la conceptualización hasta la ejecución utilizando metodologías ágiles y trabajo en equipo.
 
 ## Competencias
 
-***Diseño***: Adobe Creative Suite (Photoshop, Illustrator, InDesign), diseño gráfico, producción multimedia, fotografía, edición y retoque de video.
+***Diseño***: Adobe Creative Suite (Photoshop, Illustrator, InDesign), diseño gráfico, producción multimedia, fotografía, edición de video.
 
-**Desarrollo Web**: HTML, CSS, JavaScript, PHP, React, Next.js, Symfony, WordPress, Drupal.
+***Desarrollo Web***: HTML, CSS, JavaScript, PHP, Java, C#, SQL, React, Next.js, Spring Boot, Bootstrap, Tailwind, Symfony, WordPress.
 
-
-**Control de Versiones y Gestión de Proyectos**: Git, GitHub, metodologías ágiles.
+***Control de Versiones y Gestión de Proyectos***: Git, GitHub, metodologías ágiles.
 
 ***Marketing***: Diseño de campañas, email marketing, creación de contenido para redes sociales.
+
+
 
 ## Educación
 
@@ -75,7 +77,7 @@ Diseñador multimedia y desarrollador web con 13 años de experiencia combinando
 
 - Castellano: Nativo
 - Catalán: Nativo
-- Inglés: Nivel universitario (Competencia profesional completa en lectura y escritura)
+- Inglés: Competencia profesional completa
 - Italiano: Comprensión avanzada
 - Francés y Portugués: Nociones básicas
 
@@ -97,3 +99,7 @@ Diseñador multimedia y desarrollador web con 13 años de experiencia combinando
 - Diseño y desarrollo de sitio web corporativo para DigitalBox, incluyendo implementación completa de estrategia digital en Wordpress
 - Creación y gestión de campaña de branding integral para LeadEasily
 
+- Colaboración pro-bono con la ONG [Kasamu Aku](https://www.kasamuaku.org/) en desarrollo y mantenimiento web
+- Diseño y desarrollo de material multimedia interactivo para Controlsa (DVD + CD), cumpliendo el plazo para la presentación del prototipo en la exposición internacional de Ginebra
+- Desarrollo de sitio web corporativo para DigitalBox en WordPress
+- Diseño e implementación de identidad de marca para LeadEasily
