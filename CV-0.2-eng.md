@@ -5,97 +5,95 @@
 ### Contact Information
 
 `email:`[lincografic@gmail.com](mailto:lincografic@gmail.com) |
-`webpage:`[lincografic.com](http://lincografic.com) |
+`web:`[lincografic.com](http://lincografic.com) |
 `linkedin:`[eduardo-butragueno](https://www.linkedin.com/in/eduardo-butragueno/) |
 `github:`[enchufin](https://github.com/enchufin)
 
-## Professional Summary
+## Professional Profile 
 
-Multimedia designer and web developer with 13 years of experience combining creativity and technical expertise. Specialized in graphic design, digital marketing, and front-end development, with a recent focus on technologies such as React and Next.js. Proven ability to manage multimedia projects from concept to completion, using agile methodologies and a collaborative approach.
+Multimedia designer and web developer with 13 years of experience combining creativity and technical skills. Specialized in graphic design, digital marketing, and front-end development, with recent experience in React and Next.js. Focused on managing multimedia projects from conceptualization to execution using agile methodologies and teamwork.
 
 ## Skills
 
-***Design***: Adobe Creative Suite (Photoshop, Illustrator, InDesign), graphic design, multimedia production, photography, video editing, and retouching.
+***Design***: Adobe Creative Suite (Photoshop, Illustrator, InDesign), graphic design, multimedia production, photography, video editing.
 
-***Development***: HTML, CSS, JavaScript, PHP, Java, C#, SQL.
+***Web Development***: HTML, CSS, JavaScript, PHP, Java, C#, SQL, React, Next.js, Spring Boot, Bootstrap, Tailwind, Symfony, WordPress.
 
-***Frameworks***: WordPress, React, Next.js, Spring Boot, Tailwind, Symfony.
-
-***Templates***: Vuexy, Enfold, Elementor.
-
-***Version Control***: Git, GitHub.
+***Version Control and Project Management***: Git, GitHub, agile methodologies.
 
 ***Marketing***: Campaign design, email marketing, social media content creation.
 
 ## Education
 
-*Jul 2024*, Professional Certificate in Application Development with Web Technologies - CIFO La Violeta
+*July 2024*, Professional Certificate in Web Technology Application Development - CIFO La Violeta
 
-*Jun 2017*, Degree in Multimedia - Open University of Catalonia (UOC)
+*June 2017*, Degree in Multimedia - Universitat Oberta de Catalunya (UOC)
 
-*Jun 2014*, Professional Certificate in Object-Oriented Programming and Relational Database Systems - Proyecto Universidad Empresa (PUE)
+*June 2014*, Professional Certificate in Object-Oriented Programming and Relational Databases - Proyecto Universidad Empresa (PUE)
 
-*Jun 2003*, Higher Education in Plastic Arts and Design in Illustration - EASD Serra i Abella
+*June 2003*, Higher Degree in Plastic Arts and Design in Illustration - EASD Serra i Abella
 
 ## Professional Experience
 
-### Web Application Developer Intern, ESONDE, Barcelona
+### Web Application Developer (Internship), ESONDE, Barcelona
 
 *2024*
 
-- Contributed to the development and implementation of the crypto trading app **Piranha** using Vuexy, with a focus on interface design and functionality.
-- Designed the logo and created the style guide, ensuring a consistent visual identity.
-- Customized the Vuexy template for the landing page and dashboard, enhancing the user experience.
-- Implemented multilingual dictionary management, making the app available in three languages.
-- Assisted in implementing permissions with NextAuth, securing authentication and authorization processes.
+- Actively participated in the development and implementation of the Piranha cryptotrading application using Vuexy, contributing to interface design and functionality.
+- Designed the logo and created the style guide, ensuring a coherent visual identity.
+- Customized the Vuexy template for the Landing Page and Dashboard, improving user experience.
+- Implemented multilingual dictionary management, achieving an application accessible in three languages.
+- Collaborated in implementing permissions with NextAuth, ensuring secure authentication and authorization.
 
 ### Senior Multimedia Designer, DigitalBox, Barcelona
 
 *2018 - 2022*
 
-- Led digital marketing campaigns, including banner design, email marketing, and social media content creation.
+- Led the development of digital marketing campaigns, including banner design, email marketing, and social media content.
 - Designed and maintained corporate websites and client projects using WordPress and front-end technologies.
-- Managed branding projects, creating logos and corporate materials for partners and certifications.
-- Produced corporate photography and edited videos for events and product launches.
+- Managed branding projects, creating logos and corporate materials for partners and certificates.
+- Performed corporate photography and video editing for events and product launches.
 
 ### Freelance Designer, Lincografic, Barcelona
 
-*2012 - 2018*
+*2012 - Present*
 
-- Developed graphic design and illustration projects for various clients.
-- Designed and managed websites using WordPress and responsive design techniques.
-- Created promotional materials for events and marketing campaigns.
+- Managed content and performed SEO copywriting in e-commerce, contributing to web visibility and positioning.
+- Designed customized graphic solutions for the restaurant sector, including stationery, menus, and cards, tailored to the client's identity.
+- Developed graphic design and illustration projects for various clients across multiple sectors.
+- Created and managed websites using WordPress and responsive design techniques to improve user experience.
+- Designed promotional and advertising materials for events and marketing campaigns.
 
-### Multimedia Design Intern, Incubio - Sharing Academy, Barcelona
+### Multimedia Designer (Internship), Incubio - Sharing Academy, Barcelona
 
 *2017*
 
-- Contributed to UI/UX design for an educational platform.
-- Created visual assets for marketing campaigns and social media promotion.
+- Collaborated on the UI/UX design of an educational platform.
+- Created graphic material for marketing campaigns and social media.
 
 ## Languages
 
 - Spanish: Native
 - Catalan: Native
-- English: Full professional proficiency
+- English: Full professional competence
 - Italian: Advanced comprehension
-- French & Portuguese: Basic understanding
+- French and Portuguese: Basic knowledge
 
 ## Additional Training
 
-*2023*, SEO and Digital Marketing - CIFO La Violeta, Barcelona
+*2023*, Web positioning and digital marketing - CIFO La Violeta, Barcelona
 
-*2023*, Community Management, Tools, Analytics, and Reporting - CIFO La Violeta, Barcelona
+*2023*, Community Manager, tools, analytics and reports - CIFO La Violeta, Barcelona
 
-*2022*, Symfony Framework for PHP - CIFO La Violeta, Barcelona
+*2022*, Symfony (PHP Framework) - CIFO La Violeta, Barcelona
 
-*2021*, Fundamentals of Programming in Python - Python Institute, PUE Online
+*2021*, Fundamentals of Python Programming - Python Institute, PUE online
 
-*2021*, Web Development for E-commerce - P&S Global Miranda SL, Online
+*2021*, Web Development for E-Commerce - P&S Global Miranda SL, online
 
-## Notable Projects
+## Featured Projects
 
-- Collaboration with the NGO [Kasamu Aku](https://www.kasamuaku.org/)
-- Website design and development for **DigitalBox**
-- Integral branding campaign for **LeadEasily**
-- Design of materials for international technology fairs and congresses
+- Pro-bono collaboration with the NGO [Kasamu Aku](https://www.kasamuaku.org/) in web development and maintenance
+- Design and development of interactive multimedia material for Controlsa (DVD + CD), meeting the deadline for prototype presentation at the Geneva international exhibition
+- Development of corporate website for DigitalBox using WordPress
+- Design and implementation of brand identity for LeadEasily
