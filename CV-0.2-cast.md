@@ -10,20 +10,16 @@
 `github:`[enchufin](https://github.com/enchufin)
 
 ## Perfil Profesional
-
-Diseñador multimedia y desarrollador web con 13 años de experiencia combinando creatividad y habilidades técnicas. Especializado en diseño gráfico, marketing digital y desarrollo front-end, con un enfoque reciente en tecnologías como React y Next.js. Destaco por mi capacidad para gestionar proyectos multimedia desde la conceptualización hasta la ejecución, utilizando metodologías ágiles y trabajo en equipo.
+Diseñador multimedia y desarrollador web con 13 años de experiencia combinando creatividad, gestión de proyectos y habilidades técnicas. Especializado en diseño gráfico, marketing digital y desarrollo front-end, con un enfoque reciente en tecnologías como React y Next.js. Destaco por mi capacidad para gestionar proyectos multimedia desde la conceptualización hasta la ejecución, utilizando metodologías ágiles y trabajo en equipo.
 
 ## Competencias
 
 ***Diseño***: Adobe Creative Suite (Photoshop, Illustrator, InDesign), diseño gráfico, producción multimedia, fotografía, edición y retoque de video.
 
-***Desarrollo***: HTML, CSS, JavaScript, PHP, Java, C#, SQL.
+**Desarrollo Web**: HTML, CSS, JavaScript, PHP, React, Next.js, Symfony, WordPress, Drupal.
 
-***Frameworks***: WordPress, React, Next.js, Spring Boot, Tailwind, Symfony.
 
-***Plantillas***: Vuexy, Enfold, Elementor.
-
-***Control de Versiones***: Git, GitHub.
+**Control de Versiones y Gestión de Proyectos**: Git, GitHub, metodologías ágiles.
 
 ***Marketing***: Diseño de campañas, email marketing, creación de contenido para redes sociales.
 
@@ -60,10 +56,12 @@ Diseñador multimedia y desarrollador web con 13 años de experiencia combinando
 
 ### Diseñador Freelance, Lincografic, Barcelona
 
-*2012 - 2018*
+*2012 - Actualidad*
 
-- Desarrollé proyectos de diseño gráfico e ilustración para diversos clientes.
-- Creé y gestioné sitios web utilizando WordPress y técnicas de diseño responsivo.
+- Gestioné contenido y realicé copywriting SEO en ecommerce, contribuyendo a la visibilidad y posicionamiento web.
+- Diseñé soluciones gráficas personalizadas para el sector de restauración, incluyendo papelería, menús y cartas, ajustadas a la identidad del cliente.
+- Desarrollé proyectos de diseño gráfico e ilustración para diversos clientes en múltiples sectores.
+- Creé y gestioné sitios web utilizando WordPress y técnicas de diseño responsivo para mejorar la experiencia del usuario.
 - Diseñé material promocional y publicitario para eventos y campañas de marketing.
 
 ### Diseñador Multimedia (Prácticas), Incubio - Sharing Academy, Barcelona
@@ -77,7 +75,7 @@ Diseñador multimedia y desarrollador web con 13 años de experiencia combinando
 
 - Castellano: Nativo
 - Catalán: Nativo
-- Inglés: Competencia profesional completa
+- Inglés: Nivel universitario (Competencia profesional completa en lectura y escritura)
 - Italiano: Comprensión avanzada
 - Francés y Portugués: Nociones básicas
 
@@ -94,7 +92,8 @@ Diseñador multimedia y desarrollador web con 13 años de experiencia combinando
 *2021*, Desarrollo Web para Comercio Electrónico - P&S Global Miranda SL, online
 ## Proyectos Destacados
 
-- Colaboración con la ONG [Kasamu Aku](https://www.kasamuaku.org/)
-- Diseño y desarrollo de sitio web corporativo para DigitalBox
-- Creación de campaña de branding integral para LeadEasily
-- Diseño de materiales para congresos y ferias internacionales de tecnología
+- Colaboración pro-bono en mantenimiento web para la ONG [Kasamu Aku](https://www.kasamuaku.org/)
+- Diseño y dirección del desarrollo de material multimedia interactivo para Controlsa (DVD + CD), cumpliendo plazos críticos para su presentación en la exposición internacional de Ginebra
+- Diseño y desarrollo de sitio web corporativo para DigitalBox, incluyendo implementación completa de estrategia digital en Wordpress
+- Creación y gestión de campaña de branding integral para LeadEasily
+
