@@ -45,7 +45,7 @@ Multimedia designer and web developer with 13 years of experience combining crea
 - Implemented multilingual dictionary management, achieving an application accessible in three languages.
 - Collaborated in implementing permissions with NextAuth, ensuring secure authentication and authorization.
 
-### Senior Multimedia Designer, DigitalBox, Barcelona
+### Senior Multimedia Designer and IT Manager, DigitalBox, Barcelona
 
 *2016 - 2022*
 
