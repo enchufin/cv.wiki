@@ -45,7 +45,7 @@ Dissenyador multimèdia i desenvolupador web amb 13 anys d'experiència combinan
 - Vaig implementar la gestió multilingüe del diccionari, aconseguint una aplicació accessible en tres idiomes.
 - Vaig col·laborar en la implementació de permisos amb NextAuth, assegurant l'autenticació i autorització segures.
 
-### Dissenyador Multimèdia Sènior, DigitalBox, Barcelona
+### Dissenyador Multimèdia Sènior i Responsable IT, DigitalBox, Barcelona
 
 *2016 - 2022*
 
