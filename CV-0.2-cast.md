@@ -47,7 +47,7 @@ Diseñador multimedia y desarrollador web con 13 años de experiencia combinando
 - Implementé la gestión multilingüe del diccionario, logrando una aplicación accesible en tres idiomas.
 - Colaboré en la implementación de permisos con NextAuth, asegurando la autenticación y autorización seguras.
 
-### Diseñador Multimedia Senior, DigitalBox, Barcelona
+### Diseñador Multimedia Senior e IT Manager, DigitalBox, Barcelona
 
 *2016 - 2022*
 
