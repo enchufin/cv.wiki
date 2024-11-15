@@ -49,7 +49,7 @@ Diseñador multimedia y desarrollador web con 13 años de experiencia combinando
 
 ### Diseñador Multimedia Senior, DigitalBox, Barcelona
 
-*2018 - 2022*
+*2016 - 2022*
 
 - Lideré el desarrollo de campañas de marketing digital, incluyendo diseño de banners, email marketing y contenido para redes sociales.
 - Diseñé y mantuve sitios web corporativos y proyectos de clientes utilizando WordPress y tecnologías front-end.
