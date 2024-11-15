@@ -66,7 +66,7 @@ Dissenyador multimèdia i desenvolupador web amb 13 anys d'experiència combinan
 
 ### Dissenyador Multimèdia (Pràctiques), Incubio - Sharing Academy, Barcelona
 
-*2017*
+*2016*
 
 - Vaig col·laborar en el disseny de la UI/UX d'una plataforma educativa.
 - Vaig crear material gràfic per a campanyes de màrqueting i xarxes socials.
