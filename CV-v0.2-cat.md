@@ -47,7 +47,7 @@ Dissenyador multimèdia i desenvolupador web amb 13 anys d'experiència combinan
 
 ### Dissenyador Multimèdia Sènior, DigitalBox, Barcelona
 
-*2018 - 2022*
+*2016 - 2022*
 
 - Vaig liderar el desenvolupament de campanyes de màrqueting digital, incloent disseny de banners, email marketing i contingut per a xarxes socials.
 - Vaig dissenyar i mantenir llocs web corporatius i projectes de clients utilitzant WordPress i tecnologies front-end.
