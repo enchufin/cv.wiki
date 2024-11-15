@@ -66,7 +66,7 @@ Multimedia designer and web developer with 13 years of experience combining crea
 
 ### Multimedia Designer (Internship), Incubio - Sharing Academy, Barcelona
 
-*2017*
+*2015*
 
 - Collaborated on the UI/UX design of an educational platform.
 - Created graphic material for marketing campaigns and social media.
