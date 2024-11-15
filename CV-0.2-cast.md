@@ -68,7 +68,7 @@ Diseñador multimedia y desarrollador web con 13 años de experiencia combinando
 
 ### Diseñador Multimedia (Prácticas), Incubio - Sharing Academy, Barcelona
 
-*2017*
+*2015*
 
 - Colaboré en el diseño de la UI/UX de una plataforma educativa.
 - Creé material gráfico para campañas de marketing y redes sociales.
