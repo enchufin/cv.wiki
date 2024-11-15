@@ -47,7 +47,7 @@ Multimedia designer and web developer with 13 years of experience combining crea
 
 ### Senior Multimedia Designer, DigitalBox, Barcelona
 
-*2018 - 2022*
+*2016 - 2022*
 
 - Led the development of digital marketing campaigns, including banner design, email marketing, and social media content.
 - Designed and maintained corporate websites and client projects using WordPress and front-end technologies.
